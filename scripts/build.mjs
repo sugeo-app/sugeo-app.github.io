@@ -7,7 +7,7 @@ const OUT = new URL('../docs/', import.meta.url);
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
 
-const script = engineSource() + '\n' + read('src/app.js');
+const script = engineSource() + '\n' + read('src/app.js').replaceAll('{{BUILT}}', new Date().toISOString().slice(0, 10).replace(/-/g, '.'));
 const html = read('src/index.template.html')
   .replace('{{STYLE}}', () => read('src/styles.css'))
   .replace('{{SCRIPT}}', () => script);

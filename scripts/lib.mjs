@@ -4,17 +4,20 @@ import vm from 'node:vm';
 
 export const read = p => readFileSync(new URL('../' + p, import.meta.url), 'utf8');
 
+export const LANGS = ['en', 'ja', 'zh'];
 export function loadItems() {
   const items = JSON.parse(read('data/items.json'));
-  // 영어 번역(data/en.json)을 한국어 이름으로 찾아 붙이기
-  const en = JSON.parse(read('data/en.json'));
   const names = new Set(items.map(x => x.name));
-  for (const k of Object.keys(en)) if (!names.has(k)) throw new Error(`data/en.json: '${k}' 품목이 data/items.json에 없어`);
-  for (const x of items) {
-    const e = en[x.name]; if (!e) continue;
-    if (!e.name || !Array.isArray(e.aliases) || !Array.isArray(e.parts) || e.parts.length !== x.parts.length)
-      throw new Error(`data/en.json '${x.name}': name/aliases가 없거나 parts 개수(${e.parts && e.parts.length})가 한국어(${x.parts.length})랑 달라`);
-    x.en = e;
+  // 번역(data/en.json, ja.json, zh.json)을 한국어 이름으로 찾아 붙이기
+  for (const L of LANGS) {
+    let tr; try { tr = JSON.parse(read(`data/${L}.json`)); } catch (e) { if (e.code === 'ENOENT') continue; throw e; }
+    for (const k of Object.keys(tr)) if (!names.has(k)) throw new Error(`data/${L}.json: '${k}' 품목이 data/items.json에 없어`);
+    for (const x of items) {
+      const e = tr[x.name]; if (!e) continue;
+      if (!e.name || !Array.isArray(e.aliases) || !Array.isArray(e.parts) || e.parts.length !== x.parts.length)
+        throw new Error(`data/${L}.json '${x.name}': name/aliases가 없거나 parts 개수(${e.parts && e.parts.length})가 한국어(${x.parts.length})랑 달라`);
+      x[L] = e;
+    }
   }
   for (const [i, x] of items.entries()) {
     if (!x.name || !Array.isArray(x.aliases) || !x.aliases.length || !Array.isArray(x.parts) || !x.parts.length)
@@ -26,7 +29,7 @@ export function loadItems() {
 
 // 화면 코드가 쓰는 내부 모양(n, item, parts, tip)으로 바꿔서 DB로 넣어
 export function engineSource(items = loadItems()) {
-  const db = `const DB=${JSON.stringify(items)}.map(x=>({n:x.en?x.aliases.concat(x.en.aliases,[x.en.name]):x.aliases,item:x.name,parts:x.parts,tip:x.tip||"",en:x.en}));\n`;
+  const db = `const DB=${JSON.stringify(items)}.map(x=>({n:x.aliases.concat(...["en","ja","zh"].filter(L=>x[L]).map(L=>x[L].aliases.concat([x[L].name]))),item:x.name,parts:x.parts,tip:x.tip||"",en:x.en,ja:x.ja,zh:x.zh}));\n`;
   return db + read('src/engine.js');
 }
 

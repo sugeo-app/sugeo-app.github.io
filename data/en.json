@@ -816,7 +816,10 @@
 "broken plate",
 "broken bowl",
 "mug",
-"coffee mug"
+"coffee mug",
+"ceramic plate",
+"ceramic bowl",
+"porcelain plate"
 ],
 "parts": [
 {
@@ -1508,7 +1511,8 @@
 "lotion bottle",
 "toner bottle",
 "cream jar",
-"skincare bottle"
+"skincare bottle",
+"skin toner"
 ],
 "parts": [
 {
@@ -2277,5 +2281,884 @@
 }
 ],
 "tip": "Aerosol cans that hiss when sprayed are disposed of differently."
+},
+"플라스틱 그릇": {
+"name": "Plastic dish",
+"aliases": [
+"plastic dish",
+"plastic bowl",
+"plastic plate",
+"plastic tray",
+"kids plate",
+"baby bowl"
+],
+"parts": [
+{
+"name": "Dish",
+"steps": [
+"Wash off food",
+"Put with plastic"
+]
+}
+],
+"tip": "Heavy, hard melamine dishes can't be recycled, so they go in the general waste bag."
+},
+"멜라민 그릇": {
+"name": "Melamine dish",
+"aliases": [
+"melamine",
+"melamine dish",
+"melamine plate",
+"melamine bowl"
+],
+"parts": [
+{
+"name": "Dish",
+"steps": [
+"It's non-recyclable plastic, so general waste bag",
+"Large ones go in the non-burnable sack"
+]
+}
+],
+"tip": "It looks like plastic, but don't put it with plastic recycling."
+},
+"스테인리스 그릇": {
+"name": "Stainless steel dish",
+"aliases": [
+"stainless bowl",
+"stainless plate",
+"steel bowl",
+"metal bowl",
+"mixing bowl",
+"steel cup",
+"metal cup"
+],
+"parts": [
+{
+"name": "Dish",
+"steps": [
+"Wash it and put with scrap metal"
+]
+}
+],
+"tip": ""
+},
+"나무 식기": {
+"name": "Wooden tableware",
+"aliases": [
+"wooden bowl",
+"wooden plate",
+"wooden spoon",
+"wooden tray",
+"bamboo bowl"
+],
+"parts": [
+{
+"name": "Tableware",
+"steps": [
+"General waste bag",
+"Cut big pieces to fit"
+]
+}
+],
+"tip": ""
+},
+"손톱깎이·족집게": {
+"name": "Nail clippers / tweezers",
+"aliases": [
+"nail clipper",
+"nail clippers",
+"tweezers",
+"cuticle nipper",
+"nail file"
+],
+"parts": [
+{
+"name": "Tool",
+"steps": [
+"Metal ones go with scrap metal",
+"If a plastic handle won't come off, general waste bag"
+]
+}
+],
+"tip": ""
+},
+"귀이개": {
+"name": "Ear pick",
+"aliases": [
+"ear pick",
+"ear cleaner"
+],
+"parts": [
+{
+"name": "Ear pick",
+"steps": [
+"General waste bag"
+]
+}
+],
+"tip": "All-metal ones can go with scrap metal."
+},
+"빗": {
+"name": "Comb / hairbrush",
+"aliases": [
+"comb",
+"hairbrush",
+"hair brush"
+],
+"parts": [
+{
+"name": "Comb",
+"steps": [
+"General waste bag"
+]
+}
+],
+"tip": ""
+},
+"화장 브러시": {
+"name": "Makeup brush",
+"aliases": [
+"makeup brush",
+"cosmetic brush",
+"brush"
+],
+"parts": [
+{
+"name": "Brush",
+"steps": [
+"General waste bag"
+]
+}
+],
+"tip": ""
+},
+"쇠 공구": {
+"name": "Metal hand tool",
+"aliases": [
+"hammer",
+"pliers",
+"wrench",
+"spanner",
+"screwdriver",
+"saw",
+"hand tool"
+],
+"parts": [
+{
+"name": "Tool",
+"steps": [
+"Remove plastic or wooden handles if you can",
+"Put the metal part with scrap metal"
+]
+}
+],
+"tip": "Power tools are small appliances."
+},
+"스케치북·스프링 노트": {
+"name": "Sketchbook / spiral notebook",
+"aliases": [
+"sketchbook",
+"spiral notebook",
+"notepad"
+],
+"parts": [
+{
+"name": "Paper",
+"steps": [
+"Remove plastic-coated covers",
+"Put with paper"
+]
+},
+{
+"name": "Spiral",
+"steps": [
+"Pull it out: metal goes with scrap metal, plastic in the general waste bag"
+]
+}
+],
+"tip": ""
+},
+"도장·인주": {
+"name": "Stamp / ink pad",
+"aliases": [
+"name stamp",
+"seal",
+"ink pad",
+"stamp pad"
+],
+"parts": [
+{
+"name": "Stamp",
+"steps": [
+"General waste bag"
+]
+}
+],
+"tip": "Cut up a personal name seal before throwing it out."
+},
+"버블티": {
+"name": "Bubble tea",
+"aliases": [
+"bubble tea",
+"boba",
+"milk tea",
+"boba cup",
+"tapioca pearls"
+],
+"parts": [
+{
+"name": "Leftover drink",
+"steps": [
+"Pour it down the sink"
+]
+},
+{
+"name": "Pearls",
+"steps": [
+"Scoop them into food waste"
+]
+},
+{
+"name": "Cup",
+"steps": [
+"Rinse and put with plastic"
+]
+},
+{
+"name": "Seal film",
+"steps": [
+"Peel, rinse and put with plastic film",
+"If it won't come off, general waste bag"
+]
+},
+{
+"name": "Straw",
+"steps": [
+"General waste bag"
+]
+}
+],
+"tip": ""
+},
+"김밥 은박지": {
+"name": "Gimbap foil wrapper",
+"aliases": [
+"gimbap foil",
+"kimbap wrapper"
+],
+"parts": [
+{
+"name": "Wrapper",
+"steps": [
+"It's paper laminated with foil, so general waste bag"
+]
+}
+],
+"tip": "Only clean pure aluminum foil goes with scrap metal."
+},
+"샌드위치 포장": {
+"name": "Sandwich packaging",
+"aliases": [
+"sandwich case",
+"sandwich container",
+"sandwich box"
+],
+"parts": [
+{
+"name": "Case",
+"steps": [
+"Rinse and put with plastic"
+]
+},
+{
+"name": "Film / sticker",
+"steps": [
+"Film goes with plastic film; stickers in the general waste bag"
+]
+}
+],
+"tip": ""
+},
+"보냉백": {
+"name": "Insulated cooler bag",
+"aliases": [
+"cooler bag",
+"insulated bag",
+"foil cooler bag",
+"thermal bag"
+],
+"parts": [
+{
+"name": "Bag",
+"steps": [
+"Layers are bonded together, so general waste bag"
+]
+}
+],
+"tip": "Clean ones are handy to reuse for grocery runs."
+},
+"프링글스 통": {
+"name": "Pringles can",
+"aliases": [
+"pringles",
+"pringles can",
+"chip tube"
+],
+"parts": [
+{
+"name": "Tube",
+"steps": [
+"Paper bonded with foil and a metal base, so general waste bag"
+]
+},
+{
+"name": "Lid",
+"steps": [
+"Put with plastic"
+]
+}
+],
+"tip": "May differ by district."
+},
+"작은 주방 도구": {
+"name": "Small kitchen tool",
+"aliases": [
+"bottle opener",
+"can opener",
+"corkscrew",
+"peeler",
+"grater",
+"whisk",
+"measuring spoon",
+"knife sharpener",
+"funnel",
+"ice cream scoop"
+],
+"parts": [
+{
+"name": "All-metal",
+"steps": [
+"Put all-metal ones with scrap metal"
+]
+},
+{
+"name": "With plastic or wood",
+"steps": [
+"If the handle won't come off, general waste bag"
+]
+}
+],
+"tip": ""
+},
+"종량제 봉투": {
+"name": "Volume-based waste bag",
+"aliases": [
+"pay as you throw bag",
+"jongnyangje bag",
+"trash bag",
+"garbage bag",
+"food waste bag"
+],
+"parts": [
+{
+"name": "Bag",
+"steps": [
+"You don't throw this away: it's the bag you put waste in",
+"Fill it, tie it and put it out on your area's day and spot"
+]
+}
+],
+"tip": "Food-waste bags are only for food waste. Some community centers exchange unused bags if you move to another district."
+},
+"불연성 마대": {
+"name": "Non-burnable waste sack",
+"aliases": [
+"non-burnable sack",
+"special sack",
+"rubble sack"
+],
+"parts": [
+{
+"name": "Sack",
+"steps": [
+"It's a sack for things that don't burn, like broken glass, ceramics or soil",
+"Buy one at a local mart or community center, fill it and put it out at the set spot"
+]
+}
+],
+"tip": "The name and where to buy it differ a bit by district."
+},
+"샤워볼·때타월": {
+"name": "Shower puff / scrub towel",
+"aliases": [
+"shower puff",
+"loofah",
+"bath sponge",
+"scrub towel",
+"exfoliating towel",
+"italy towel"
+],
+"parts": [
+{
+"name": "Item",
+"steps": [
+"General waste bag"
+]
+}
+],
+"tip": ""
+},
+"작은 플라스틱 생활용품": {
+"name": "Small plastic household item",
+"aliases": [
+"toothbrush holder",
+"soap dish",
+"toilet paper holder",
+"cutlery holder",
+"small plastic item"
+],
+"parts": [
+{
+"name": "Item",
+"steps": [
+"Small items can't be sorted, so general waste bag"
+]
+}
+],
+"tip": "Large all-plastic items (basins, baskets, tubs) go with plastic."
+},
+"건조기 시트": {
+"name": "Dryer sheet",
+"aliases": [
+"dryer sheet",
+"fabric softener sheet"
+],
+"parts": [
+{
+"name": "Sheet",
+"steps": [
+"General waste bag"
+]
+}
+],
+"tip": ""
+},
+"치아 교정기·틀니": {
+"name": "Retainer / dentures",
+"aliases": [
+"retainer",
+"aligner",
+"invisalign",
+"dentures",
+"mouthguard"
+],
+"parts": [
+{
+"name": "Item",
+"steps": [
+"Rinse and put in the general waste bag"
+]
+}
+],
+"tip": "For dentures with a lot of metal, ask your dentist first."
+},
+"액세서리": {
+"name": "Jewelry / accessories",
+"aliases": [
+"jewelry",
+"accessory",
+"ring",
+"necklace",
+"earrings",
+"bracelet",
+"brooch",
+"piercing"
+],
+"parts": [
+{
+"name": "Accessory",
+"steps": [
+"Small ones go in the general waste bag"
+]
+}
+],
+"tip": "Gold or silver can be sold at a jewelry shop. Larger all-metal pieces can go with scrap metal."
+},
+"종이 파일·폴더": {
+"name": "Paper file folder",
+"aliases": [
+"paper folder",
+"file folder",
+"manila folder"
+],
+"parts": [
+{
+"name": "Paper",
+"steps": [
+"Put with paper"
+]
+},
+{
+"name": "Metal fastener",
+"steps": [
+"Remove metal clips and put with scrap metal"
+]
+}
+],
+"tip": "Plastic-coated folders go in the general waste bag."
+},
+"숯·번개탄": {
+"name": "Charcoal / briquettes",
+"aliases": [
+"charcoal",
+"bbq charcoal",
+"briquette",
+"coal briquette"
+],
+"parts": [
+{
+"name": "Charcoal",
+"steps": [
+"Make sure it's fully out and cold",
+"Wet it, then put it in the general waste bag"
+]
+}
+],
+"tip": "Hidden embers can start a fire inside the bag. Coal briquette ash rules differ by district."
+},
+"폭죽": {
+"name": "Fireworks",
+"aliases": [
+"fireworks",
+"firecracker",
+"sparkler"
+],
+"parts": [
+{
+"name": "Fireworks",
+"steps": [
+"Soak used ones in water until fully out",
+"Drain and put in the general waste bag"
+]
+}
+],
+"tip": "Don't throw away unexploded fireworks as they are; soak them well in water first."
+},
+"자동차 소모품": {
+"name": "Car supplies",
+"aliases": [
+"engine oil",
+"used oil",
+"antifreeze",
+"coolant",
+"wiper blade",
+"car battery"
+],
+"parts": [
+{
+"name": "Item",
+"steps": [
+"Never pour it down drains or on the ground",
+"Leave it at a repair shop or ask your district office"
+]
+}
+],
+"tip": ""
+},
+"선물세트 포장": {
+"name": "Gift set packaging",
+"aliases": [
+"gift set",
+"gift box",
+"holiday gift set"
+],
+"parts": [
+{
+"name": "Outer box",
+"steps": [
+"Remove tape, flatten and put with paper"
+]
+},
+{
+"name": "Inner tray",
+"steps": [
+"Plastic trays with plastic, styrofoam with styrofoam"
+]
+},
+{
+"name": "Film / ribbon",
+"steps": [
+"Film with plastic film; ribbons and string in the general waste bag"
+]
+}
+],
+"tip": "Heavily coated glossy boxes go in the general waste bag."
+},
+"된장·고추장 같은 장류": {
+"name": "Fermented pastes (doenjang, gochujang)",
+"aliases": [
+"doenjang",
+"gochujang",
+"soybean paste",
+"red pepper paste",
+"ssamjang"
+],
+"parts": [
+{
+"name": "Leftover paste",
+"steps": [
+"Some districts take lumps of salty paste in the general waste bag",
+"Check your district's rule"
+]
+},
+{
+"name": "Food with paste on it",
+"steps": [
+"Rinse with water, then food waste"
+]
+},
+{
+"name": "Tub",
+"steps": [
+"Empty, rinse and put with plastic"
+]
+}
+],
+"tip": "Seoul's standard is 'rinse, then food waste', but some districts (like Geumcheon) take the paste itself as general waste."
+},
+"목줄·하네스": {
+"name": "Leash / harness",
+"aliases": [
+"leash",
+"dog leash",
+"harness",
+"collar",
+"muzzle"
+],
+"parts": [
+{
+"name": "Leash",
+"steps": [
+"Remove big metal clips for scrap metal",
+"The rest goes in the general waste bag"
+]
+}
+],
+"tip": ""
+},
+"휠체어·보행기": {
+"name": "Wheelchair / walker",
+"aliases": [
+"wheelchair",
+"walker",
+"rollator",
+"crutches"
+],
+"parts": [
+{
+"name": "Item",
+"steps": [
+"Report it as bulky waste to your district",
+"If usable, ask a welfare center about donating"
+]
+}
+],
+"tip": ""
+},
+"완충 봉투(안전봉투)": {
+"name": "Padded mailer",
+"aliases": [
+"padded envelope",
+"bubble mailer",
+"padded mailer"
+],
+"parts": [
+{
+"name": "All-plastic",
+"steps": [
+"Put with plastic film"
+]
+},
+{
+"name": "Paper with bubble lining",
+"steps": [
+"If the layers won't separate, general waste bag"
+]
+}
+],
+"tip": ""
+},
+"화이트보드·칠판": {
+"name": "Whiteboard / chalkboard",
+"aliases": [
+"whiteboard",
+"chalkboard",
+"cork board",
+"bulletin board"
+],
+"parts": [
+{
+"name": "Small board",
+"steps": [
+"General waste bag"
+]
+},
+{
+"name": "Large board",
+"steps": [
+"If it doesn't fit in a bag, report it as bulky waste"
+]
+}
+],
+"tip": ""
+},
+"기름통·말통": {
+"name": "Fuel can / jerrycan",
+"aliases": [
+"fuel can",
+"jerry can",
+"kerosene",
+"gasoline",
+"petrol",
+"diesel"
+],
+"parts": [
+{
+"name": "Leftover fuel",
+"steps": [
+"Never pour it down drains or on the ground",
+"Ask a gas station or your district office"
+]
+},
+{
+"name": "Empty can",
+"steps": [
+"Empty it fully, open the cap and let it dry",
+"Put with plastic"
+]
+}
+],
+"tip": "It catches fire easily, so keep it away from flames."
+},
+"내열·강화유리": {
+"name": "Heat-resistant / tempered glass",
+"aliases": [
+"pyrex glass",
+"glass dish",
+"glass bowl",
+"glass plate",
+"tempered glass",
+"glass lid",
+"glass pot lid"
+],
+"parts": [
+{
+"name": "Glass",
+"steps": [
+"Wrap in newspaper and put in the non-burnable sack"
+]
+}
+],
+"tip": "It melts at a different temperature from bottle glass, so never mix them."
+},
+"잉크 카트리지": {
+"name": "Ink / toner cartridge",
+"aliases": [
+"ink cartridge",
+"printer ink",
+"printer toner",
+"toner cartridge"
+],
+"parts": [
+{
+"name": "Cartridge",
+"steps": [
+"Take it to the seller's or community center's collection box"
+]
+}
+],
+"tip": "If there isn't one, wrap it in plastic and put it in the general waste bag."
+},
+"휴대폰 보호필름": {
+"name": "Screen protector",
+"aliases": [
+"screen protector",
+"tempered glass protector",
+"phone film"
+],
+"parts": [
+{
+"name": "Film",
+"steps": [
+"Peel it off and put it in the general waste bag"
+]
+}
+],
+"tip": "Wrap tempered-glass protectors so broken edges don't cut anyone."
+},
+"작은 생활 잡화": {
+"name": "Small household knick-knack",
+"aliases": [
+"fridge magnet",
+"magnet",
+"snow globe",
+"music box",
+"jewelry box",
+"compass",
+"magnifying glass",
+"tape measure",
+"shower cap",
+"sleep mask",
+"neck pillow",
+"phone stand",
+"selfie stick",
+"tripod",
+"hourglass",
+"hand mirror"
+],
+"parts": [
+{
+"name": "Item",
+"steps": [
+"Small mixed-material items go in the general waste bag",
+"Remove large all-metal parts for scrap metal"
+]
+}
+],
+"tip": "Take out any batteries for the battery bin. If glass breaks, wrap it in newspaper."
+},
+"잼·과일청": {
+"name": "Jam / fruit syrup",
+"aliases": [
+"jam",
+"strawberry jam",
+"fruit preserve",
+"honey",
+"citron tea",
+"yuja tea",
+"fruit syrup"
+],
+"parts": [
+{
+"name": "Leftover jam/syrup",
+"steps": [
+"Rinse small leftovers with water into food waste"
+]
+},
+{
+"name": "Jar",
+"steps": [
+"Empty, rinse and put with glass bottles"
+]
+},
+{
+"name": "Lid",
+"steps": [
+"Metal lids with scrap metal, plastic lids with plastic"
+]
+}
+],
+"tip": "If it came in a plastic tub, put the tub with plastic."
 }
 }

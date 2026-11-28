@@ -5,8 +5,10 @@ const CACHE = 'sugeo-' + VERSION;
 const FILES = {{FILES}};
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
+  // 처음 설치면 바로 쓰고, 이미 쓰던 중이면 화면에서 '새 버전 적용'을 누를 때까지 기다려
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => { if (!self.registration.active) return self.skipWaiting(); }));
 });
+self.addEventListener('message', e => { if (e.data === 'skip') self.skipWaiting(); });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys()
     .then(keys => Promise.all(keys.filter(k => k.startsWith('sugeo-') && k !== CACHE).map(k => caches.delete(k))))
